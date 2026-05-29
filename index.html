@@ -1,266 +1,861 @@
-<!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Lion NDT - Nondestructive Consulting Services</title>
-<meta name="description" content="Lion NDT provides nondestructive testing consulting, training, inspections, and Nadcap readiness services for aviation and industrial clients."/>
-<meta name="robots" content="index,follow"/>
-<link rel="canonical" href="https://lionndt.com/"/>
-<link rel="stylesheet" href="assets/tailwind.css"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<style>
-.service-card { transition: transform 0.3s ease, border-color 0.3s ease; }
-.service-card:hover { border-color: #1d6c9e; }
-.dark .service-card:hover { border-color: #1d6c9e; }
-</style>
-<link rel="icon" type="image/png" href="assets/logo.png" sizes="1024x1024"/>
-<link rel="apple-touch-icon" href="assets/logo.png" sizes="180x180"/>
-<meta property="og:title" content="Lion NDT - Nondestructive Consulting Services"/>
-<meta property="og:description" content="Lion NDT provides nondestructive testing consulting, training, inspections, and Nadcap readiness services for aviation and industrial clients."/>
-<meta property="og:type" content="website"/>
-<meta property="og:url" content="https://lionndt.com/"/>
-<meta property="og:image" content="assets/office.jpg"/>
-<meta property="og:locale" content="en_US"/>
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Lion NDT - Nondestructive Consulting Services"/>
-<meta name="twitter:description" content="Lion NDT provides nondestructive testing consulting, training, inspections, and Nadcap readiness services for aviation and industrial clients."/>
-<meta name="twitter:image" content="assets/office.jpg"/>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Lion NDT",
-  "url": "https://lionndt.com/",
-  "logo": "https://lionndt.com/assets/logo.png",
-  "description": "Nondestructive testing consulting, training, inspections, and Nadcap readiness services.",
-  "telephone": "+1-305-543-2100",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US",
-    "addressRegion": "Florida"
-  },
-  "areaServed": "Florida"
-}
-</script>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&amp;family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
-</head>
-<body class="bg-background-light dark:bg-background-dark text-slate-700 dark:text-slate-300 font-body antialiased">
-<div class="relative min-h-screen">
-<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm shadow-md">
-<div class="container mx-auto px-6 py-100">
-<nav class="flex items-center justify-between">
-<a class="flex items-center space-x-4" href="#home">
-<img alt="Lion NDT logo" class="h-24 w-auto px-10" src="assets/logolion2.png"/>
-</a>
-<div class="hidden md:flex items-center space-x-8">
-<a class="hover:text-primary dark:hover:text-primary transition-colors duration-300" data-i18n="nav.home" href="#home">Home</a>
-<a class="hover:text-primary dark:hover:text-primary transition-colors duration-300" data-i18n="nav.services" href="#services">Services</a>
-<a class="hover:text-primary dark:hover:text-primary transition-colors duration-300" data-i18n="nav.about" href="#about">About Us</a>
-<a class="hover:text-primary dark:hover:text-primary transition-colors duration-300" data-i18n="nav.contact" href="#contact">Contact</a>
-</div>
-<div class="flex items-center space-x-3">
-<div class="hidden md:flex items-center space-x-2">
-<button class="lang-btn px-3 py-1 rounded-md border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-200" data-lang="en">EN</button>
-<button class="lang-btn px-3 py-1 rounded-md border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-200" data-lang="es">ESP</button>
-</div>
-<button class="md:hidden p-2 rounded-md text-slate-600 dark:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu">
-<span class="material-icons" id="mobile-menu-icon">menu</span>
-</button>
-</div>
-</nav>
-<div class="md:hidden hidden mt-4 space-y-4" id="mobile-menu">
-<div class="flex flex-col space-y-2">
-<a class="block py-2 px-3 rounded-md bg-background-light dark:bg-slate-800 hover:bg-primary hover:text-white transition-colors" data-i18n="nav.home" href="#home">Home</a>
-<a class="block py-2 px-3 rounded-md bg-background-light dark:bg-slate-800 hover:bg-primary hover:text-white transition-colors" data-i18n="nav.services" href="#services">Services</a>
-<a class="block py-2 px-3 rounded-md bg-background-light dark:bg-slate-800 hover:bg-primary hover:text-white transition-colors" data-i18n="nav.about" href="#about">About Us</a>
-<a class="block py-2 px-3 rounded-md bg-background-light dark:bg-slate-800 hover:bg-primary hover:text-white transition-colors" data-i18n="nav.contact" href="#contact">Contact</a>
-</div>
-<div class="flex items-center space-x-2">
-<button class="lang-btn px-3 py-2 rounded-md border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-200 w-full text-center" data-lang="en">EN</button>
-<button class="lang-btn px-3 py-2 rounded-md border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-200 w-full text-center" data-lang="es">ESP</button>
-</div>
-</div>
-</div>
-</header>
-<main>
-<section class="relative overflow-hidden py-20 md:py-32" id="home" data-hero-rotator>
-<div class="absolute inset-0">
-<div class="absolute inset-0 bg-cover bg-center transition-opacity duration-700 opacity-100" data-hero-bg="0" style="background-image: url('assets/4.jpeg');"></div>
-<div class="absolute inset-0 bg-cover bg-center transition-opacity duration-700 opacity-0" data-hero-bg="1"></div>
-</div>
-<div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/80 pointer-events-none"></div>
-<div class="relative container mx-auto px-6 text-center text-white">
-<h1 class="font-display text-4xl md:text-6xl font-bold mb-4">
-  <span class="text-white dark:text-white inline-block px-3 py-1 rounded-md" >LION</span>
-  <span class="text-white dark:text-white inline-block px-3 py-1 rounded-md" >NDT</span>
-</h1>
-<p class="text-xl md:text-2xl mb-8 tracking-wider" data-i18n="hero.tagline">Pioneering Excellence in Nondestructive Consulting</p>
-<p class="max-w-3xl mx-auto text-slate-200" data-i18n="hero.description">
-            We provide advanced Nondestructive Testing (NDT) solutions, ensuring the integrity and reliability of your critical assets without compromising their structure. Our expert team delivers precision, safety, and peace of mind.
-          </p>
-<a class="mt-10 inline-block bg-primary text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-opacity-90 transition-transform transform hover:scale-105 duration-300" data-i18n="hero.cta" href="#contact">
-            Request a Consultation
-          </a>
-</div>
-</section>
-<section class="py-20 bg-slate-50 dark:bg-slate-900" id="services">
-<div class="container mx-auto px-6">
-<div class="text-center mb-12">
-<h2 class="text-3xl md:text-4xl font-display font-bold text-slate-800 dark:text-white" data-i18n="services.title">Our Consulting Services</h2>
-<p class="mt-4 max-w-2xl mx-auto text-lg text-slate-600 dark:text-slate-400" data-i18n="services.subtitle">
-    Specialized expertise to meet your industry's highest standards.
-</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-    <div class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary">
-    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6">
-    <img alt="eddy current testing icon" class="h-8 w-8 object-contain" loading="lazy" src="assets/icons/tool.png"/>
-    </div>
-    <h3 class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3" data-i18n="services.cwi.title">Certified Welding Inspections (CWI):</h3>
-    <p class="whitespace-pre-line" data-i18n="services.cwi.body">Certified Welding Inspection (CWI) service provides expert evaluation of welds for aircraft and industrial structures to ensure quality and safety.
-    </p>
-    </div>
-    <div class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary">
-        <div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6">
-            <img alt="NDT services icon" class="h-8 w-8 object-contain" loading="lazy" src="assets/icons/iconosvg/Asset 26.svg"/>
-        </div>
-        <h3 class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3" data-i18n="services.ndt.title">NDT:</h3>
-        <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300">
-            <li data-i18n="services.ndt.item1">Develop and review Procedure and Technique Sheets.</li>
-            <li data-i18n="services.ndt.item2">Provide training and certification for trainees and NDT Level I, II, and III personnel.</li>
-            <li data-i18n="services.ndt.item3">Conduct proficiency evaluations and vision examinations for both NDT personnel and Quality Inspectors.</li>
-            <li data-i18n="services.ndt.item4">Perform Probability of Detection (POD) studies.</li>
-           <!-- <li data-i18n="services.ndt.item5">NDT department design and implementation support.</li> -->
-        </ul>
-       
-    </div>
-    <div class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary">
-        <div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6">
-            <img alt="QA/QC Consulting icon" class="h-8 w-8 object-contain" loading="lazy" src="assets/icons/iconosvg/Asset 5.svg"/>
-        </div>
-        <h3 class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3" data-i18n="services.rt.title">QA/QC Consulting</h3>
-        <p class="whitespace-pre-line" data-i18n="services.rt.body">Utilizing X-rays or gamma rays to view the internal structure of components.</p>
-    </div>
-        <div class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary">
-        <div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6">
-        <img alt="Nadcap audit icon" class="h-8 w-8 object-contain" loading="lazy" src="assets/icons/nadcap.svg"/>
-        </div>
-        <h3 class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3" data-i18n="services.nc.title">Nadcap audit review:</h3>
-        <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300">
-    <li data-i18n="services.nc.item1">Gap analysis to identify areas for improvement.</li>
-    <li data-i18n="services.nc.item2">Documentation assistance for quality manuals and procedures.</li>
-    <li data-i18n="services.nc.item3">Staff training on NADCAP standards and audit preparation.</li>
-    <li data-i18n="services.nc.item4">Mock audits for compliance assessment and feedback.</li>
-    <li data-i18n="services.nc.item5">Help with corrective action plans for audit findings.</li>
-    <li data-i18n="services.nc.item6">Ongoing consultation to ensure sustained compliance.</li>
-    </ul>
-    </div>
-    <div class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary">
-        <div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6">
-<img alt="Magnetic particle testing icon" class="h-8 w-8 object-contain" loading="lazy" src="assets/icons/iconosvg/Asset 1.svg"/>
-</div>
-<h3 class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3" data-i18n="services.ut.title">Ultrasonic Testing (UT)</h3>
-<p data-i18n="services.ut.body">High-frequency sound waves to detect internal flaws and characterize material thickness.</p>
-</div>
-<div class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary">
-<div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6">
-<img alt="Magnetic particle testing icon" class="h-8 w-8 object-contain" loading="lazy" src="assets/icons/iconosvg/Asset 12.svg"/>
-</div>
-<h3 class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3" data-i18n="services.mt.title">Magnetic Particle Testing (MT)</h3>
-<p data-i18n="services.mt.body">Detecting surface and near-surface discontinuities in ferromagnetic materials.</p>
-</div>
-<div class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary">
-<div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6">
-<img alt="liquid penetrant testing icon" class="h-8 w-8 object-contain" loading="lazy" src="assets/icons/iconosvg/Asset 8.svg"/>
-</div>
-<h3 class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3" data-i18n="services.pt.title">Liquid Penetrant Testing (PT)</h3>
-<p data-i18n="services.pt.body">Revealing surface-breaking defects in non-porous materials through dye bleed-out.</p>
-</div>
-<div class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary">
-<div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6">
-<img alt="visual testing icon" class="h-8 w-8 object-contain" loading="lazy" src="assets/icons/iconosvg/Asset 10.svg"/>
-</div>
-<h3 class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3" data-i18n="services.vt.title">Visual Testing (VT)</h3>
-<p data-i18n="services.vt.body">Systematic observation of surfaces to identify discontinuities without equipment.</p>
-</div>
-<div class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary">
-<div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6">
-<img alt="eddy current testing icon" class="h-8 w-8 object-contain" loading="lazy" src="assets/icons/et.jpg"/>
-</div>
-<h3 class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3" data-i18n="services.pd.title">Eddy Current Testing (ECT)</h3>
-<p data-i18n="services.pd.body">Creating and validating NDT procedures to meet specific codes, standards, and client needs.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="py-20" id="about">
-<div class="container mx-auto px-4">
-<div class="flex flex-col md:flex-row items-center gap-12">
-<div class="md:w-1/2">
-<img alt="Engineer inspecting a component" class="rounded-lg shadow-2xl" src="assets/pc.jpg"/>
-</div>
-<div class="md:w-1/2">
-<h2 class="text-3xl md:text-4xl font-display font-bold text-slate-800 dark:text-white mb-6" data-i18n="about.title">About Lion NDT</h2>
-<p class="text-lg mb-4" data-i18n="about.body1">
-                Lion NDT is a leading provider of Nondestructive Testing (NDT) and inspection services. We are dedicated to delivering high-quality, reliable, and efficient solutions that ensure the safety and integrity of our clients' assets.
-              </p>
-<p data-i18n="about.body2">
-                Our mission is to be the trusted partner for industries that rely on the performance of their critical components. We combine state-of-the-art technology with the deep expertise of our certified professionals to offer unparalleled service and insights, helping you mitigate risk and optimize operations.
-              </p>
-</div>
-</div>
-</div>
-</section>
-<section class="py-20 bg-slate-50 dark:bg-slate-900" id="contact">
-<div class="container mx-auto px-6">
-<div class="text-center mb-12">
-<h2 class="text-3xl md:text-4xl font-display font-bold text-slate-800 dark:text-white" data-i18n="contact.title">Get in Touch</h2>
-<p class="text-2xl md:text-2xl text-slate-600">(305) 543-2100</p>
-<p class="mt-4 max-w-2xl mx-auto text-lg text-slate-600 dark:text-slate-400" data-i18n="contact.subtitle">
-              Have a project in mind or need expert advice? Contact us today.
-            </p>
-</div>
-<div class="max-w-2xl mx-auto bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-lg border border-slate-200 dark:border-slate-700">
-<form action="#" class="space-y-6" id="contact-form" method="POST">
-<div>
-<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" data-i18n="contact.name" for="name">Full Name</label>
-<input autocomplete="name" class="mt-1 block w-full rounded-md border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="name" name="name" type="text"/>
-</div>
-<div>
-<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" data-i18n="contact.email" for="email">Email Address</label>
-<input autocomplete="email" class="mt-1 block w-full rounded-md border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="email" name="email" type="email"/>
-</div>
-<div>
-<label class="block text-sm font-medium text-slate-700 dark:text-slate-300" data-i18n="contact.message" for="message">Message</label>
-<textarea class="mt-1 block w-full rounded-md border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="message" name="message" rows="4"></textarea>
-</div>
-<div>
-<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition duration-300" data-i18n="contact.submit" type="submit">
-                  Send Message
-                </button>
-</div>
-</form>
-</div>
-</div>
-</section>
-</main>
-<footer class="bg-slate-800 dark:bg-black text-slate-300">
-<div class="container mx-auto px-6 py-8 text-center">
-<a class="group flex items-center justify-center space-x-4 mb-4" href="#home">
-<img alt="Lion NDT logo" class="h-12 w-auto px-10 invert brightness-3 saturate-90 hue-rotate-[165deg] transition duration-300 group-hover:brightness-150 group-hover:scale-105" src="assets/logo.png"/>
-</a>
-<div class="flex justify-center space-x-6 mb-4">
-<a class="hover:text-white" data-i18n="nav.services" href="#services">Services</a>
-<a class="hover:text-white" data-i18n="nav.aboutShort" href="#about">About</a>
-<a class="hover:text-white" data-i18n="nav.contact" href="#contact">Contact</a>
-</div>
-<p class="text-sm text-slate-400" data-i18n="footer.copy">© 2025 Lion NDT. All Rights Reserved.</p>
-</div>
-</footer>
-</div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta name="theme-color" content="#1d6c9e" />
+    <title>
+      NDT Inspection &amp; Consulting Services in Florida | Lion NDT
+    </title>
+    <meta
+      name="description"
+      content="Nondestructive testing (NDT) inspection, consulting, training & NADCAP support across Florida: CWI, UT, MT, PT, VT and ECT. Lion NDT — call (657) 430-4666."
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://lionndt.com/" />
+    <link rel="stylesheet" href="assets/tailwind.css" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <style>
+      .service-card {
+        transition:
+          transform 0.3s ease,
+          border-color 0.3s ease;
+      }
+      .service-card:hover {
+        border-color: #1d6c9e;
+      }
+      .dark .service-card:hover {
+        border-color: #1d6c9e;
+      }
 
-<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-<script src="main.js"></script>
-</body></html>
+      /* Offset para que los anclajes no queden bajo el header */
+      html {
+        scroll-padding-top: 7rem;
+      }
+
+      #site-header {
+        transition:
+          background-color 0.3s ease,
+          color 0.3s ease;
+      }
+      #site-header .site-logo {
+        transition: filter 0.3s ease;
+      }
+
+      /* ===== Desktop (>=768px): header sólido siempre, como el original ===== */
+      @media (min-width: 768px) {
+        #site-header {
+          background-color: rgba(255, 255, 255, 0.8);
+          -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
+          box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+          color: #334155;
+        }
+        #site-header .site-logo {
+          filter: none;
+        }
+        .dark #site-header {
+          background-color: rgba(15, 23, 42, 0.8);
+          color: #cbd5e1;
+        }
+      }
+
+      /* ===== Mobile (<768px): transparente sobre el hero, sólido al hacer scroll ===== */
+      @media (max-width: 767.98px) {
+        #site-header {
+          background-color: transparent;
+          color: #ffffff;
+        }
+        #site-header .site-logo {
+          filter: brightness(0) invert(1);
+        }
+        #site-header.scrolled {
+          background-color: rgba(255, 255, 255, 0.8);
+          -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
+          box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+          color: #334155;
+        }
+        #site-header.scrolled .site-logo {
+          filter: none;
+        }
+        .dark #site-header.scrolled {
+          background-color: rgba(15, 23, 42, 0.8);
+          color: #cbd5e1;
+        }
+        /* Menú desplegado: fondo opaco para máxima legibilidad */
+        #site-header.menu-open {
+          background-color: #ffffff;
+          -webkit-backdrop-filter: none;
+          backdrop-filter: none;
+        }
+        .dark #site-header.menu-open {
+          background-color: #0f172a;
+        }
+      }
+    </style>
+    <link
+      rel="icon"
+      type="image/webp"
+      href="assets/logo.webp"
+      sizes="1024x1024"
+    />
+    <link rel="apple-touch-icon" href="assets/logo.webp" sizes="180x180" />
+    <meta
+      property="og:title"
+      content="NDT Inspection & Consulting Services in Florida | Lion NDT"
+    />
+    <meta
+      property="og:description"
+      content="Nondestructive testing (NDT) inspection, consulting, training & NADCAP support across Florida: CWI, UT, MT, PT, VT and ECT. Lion NDT — call (657) 430-4666."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lionndt.com/" />
+    <meta property="og:image" content="https://lionndt.com/assets/logo.webp" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="NDT Inspection & Consulting Services in Florida | Lion NDT"
+    />
+    <meta
+      name="twitter:description"
+      content="Nondestructive testing (NDT) inspection, consulting, training & NADCAP support across Florida: CWI, UT, MT, PT, VT and ECT. Lion NDT — call (657) 430-4666."
+    />
+    <meta name="twitter:image" content="https://lionndt.com/assets/logo.webp" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "@id": "https://lionndt.com/#business",
+        "name": "Lion NDT",
+        "url": "https://lionndt.com/",
+        "logo": "https://lionndt.com/assets/logo.webp",
+        "image": "https://lionndt.com/assets/logo.webp",
+        "description": "Nondestructive testing (NDT) consulting, inspection, training, and NADCAP audit support for aviation and industrial clients across Florida.",
+        "telephone": "+1-657-430-4666",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "FL",
+          "addressCountry": "US"
+        },
+        "areaServed": {
+          "@type": "State",
+          "name": "Florida"
+        },
+        "serviceType": [
+          "Nondestructive Testing",
+          "Certified Welding Inspection",
+          "NADCAP Audit Support",
+          "QA/QC Consulting"
+        ],
+        "knowsAbout": [
+          "Ultrasonic Testing",
+          "Magnetic Particle Testing",
+          "Liquid Penetrant Testing",
+          "Visual Testing",
+          "Eddy Current Testing",
+          "Certified Welding Inspection",
+          "NADCAP",
+          "NDT Level III"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "NDT Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Certified Welding Inspections (CWI)"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "NDT Level III Services"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "QA/QC Consulting"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "NADCAP Accreditation Support"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Ultrasonic Testing (UT)"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Magnetic Particle Testing (MT)"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Liquid Penetrant Testing (PT)"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Visual Testing (VT)"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Eddy Current Testing (ECT)"
+              }
+            }
+          ]
+        }
+      }
+    </script>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&amp;family=Roboto:wght@300;400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-700 dark:text-slate-300 font-body antialiased"
+  >
+    <div class="relative min-h-screen">
+      <header
+        id="site-header"
+        class="fixed md:sticky top-0 left-0 right-0 z-50 transition-colors duration-300"
+      >
+        <div class="container mx-auto px-6 py-2">
+          <nav class="flex items-center justify-between">
+            <a class="flex items-center space-x-4" href="#home">
+              <img
+                alt="Lion NDT logo"
+                class="site-logo h-24 w-auto px-10"
+                src="assets/logolion2.webp"
+              />
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+              <a
+                class="hover:text-primary dark:hover:text-primary transition-colors duration-300"
+                data-i18n="nav.home"
+                href="#home"
+                >Home</a
+              >
+              <a
+                class="hover:text-primary dark:hover:text-primary transition-colors duration-300"
+                data-i18n="nav.services"
+                href="#services"
+                >Services</a
+              >
+              <a
+                class="hover:text-primary dark:hover:text-primary transition-colors duration-300"
+                data-i18n="nav.about"
+                href="#about"
+                >About Us</a
+              >
+              <a
+                class="hover:text-primary dark:hover:text-primary transition-colors duration-300"
+                data-i18n="nav.contact"
+                href="#contact"
+                >Contact</a
+              >
+            </div>
+            <div class="flex items-center space-x-3">
+              <div class="hidden md:flex items-center space-x-2">
+                <button
+                  class="lang-btn px-3 py-1 rounded-md border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-200"
+                  data-lang="en"
+                >
+                  EN
+                </button>
+                <button
+                  class="lang-btn px-3 py-1 rounded-md border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-200"
+                  data-lang="es"
+                >
+                  ESP
+                </button>
+              </div>
+              <button
+                class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                id="mobile-menu-button"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+              >
+                <span class="material-icons" id="mobile-menu-icon">menu</span>
+              </button>
+            </div>
+          </nav>
+          <div
+            class="md:hidden hidden mt-3 pt-3 border-t border-slate-200"
+            id="mobile-menu"
+          >
+            <div class="flex flex-col divide-y divide-slate-200">
+              <a
+                class="py-3 px-2 font-medium text-slate-700 hover:text-primary transition-colors"
+                data-i18n="nav.home"
+                href="#home"
+                >Home</a
+              >
+              <a
+                class="py-3 px-2 font-medium text-slate-700 hover:text-primary transition-colors"
+                data-i18n="nav.services"
+                href="#services"
+                >Services</a
+              >
+              <a
+                class="py-3 px-2 font-medium text-slate-700 hover:text-primary transition-colors"
+                data-i18n="nav.about"
+                href="#about"
+                >About Us</a
+              >
+              <a
+                class="py-3 px-2 font-medium text-slate-700 hover:text-primary transition-colors"
+                data-i18n="nav.contact"
+                href="#contact"
+                >Contact</a
+              >
+            </div>
+            <div class="flex items-center gap-3 mt-4 px-2 pb-1">
+              <button
+                class="lang-btn flex-1 px-3 py-2 rounded-md border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-200"
+                data-lang="en"
+              >
+                EN
+              </button>
+              <button
+                class="lang-btn flex-1 px-3 py-2 rounded-md border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-200"
+                data-lang="es"
+              >
+                ESP
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section
+          class="relative overflow-hidden py-20 md:py-32"
+          id="home"
+          data-hero-rotator
+        >
+          <div class="absolute inset-0">
+            <div
+              class="absolute inset-0 bg-cover bg-center transition-opacity duration-700 opacity-100"
+              data-hero-bg="0"
+              style="background-image: url(&quot;assets/4.webp&quot;)"
+            ></div>
+            <div
+              class="absolute inset-0 bg-cover bg-center transition-opacity duration-700 opacity-0"
+              data-hero-bg="1"
+            ></div>
+          </div>
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/80 pointer-events-none"
+          ></div>
+          <div class="relative container mx-auto px-6 text-center text-white">
+            <h1 class="font-display text-4xl md:text-6xl font-bold mb-4">
+              <span
+                class="text-white dark:text-white inline-block px-3 py-1 rounded-md"
+                >LION</span
+              >
+              <span
+                class="text-white dark:text-white inline-block px-3 py-1 rounded-md"
+                >NDT</span
+              >
+              <span
+                class="block mt-4 font-body text-base md:text-xl font-medium tracking-normal text-slate-200"
+                data-i18n="hero.h1sub"
+                >Nondestructive Testing &amp; Inspection Services in
+                Florida</span
+              >
+            </h1>
+            <p
+              class="text-xl md:text-2xl mb-8 tracking-wider"
+              data-i18n="hero.tagline"
+            >
+              Pioneering Excellence in Nondestructive Consulting
+            </p>
+            <p
+              class="max-w-3xl mx-auto text-slate-200"
+              data-i18n="hero.description"
+            >
+              We provide advanced Nondestructive Testing (NDT) solutions,
+              ensuring the integrity and reliability of your critical assets
+              without compromising their structure. Our expert team delivers
+              precision, safety, and peace of mind.
+            </p>
+            <a
+              class="mt-10 inline-block bg-primary text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-opacity-90 transition-transform transform hover:scale-105 duration-300"
+              data-i18n="hero.cta"
+              href="#contact"
+            >
+              Request a Consultation
+            </a>
+          </div>
+        </section>
+        <section class="py-20 bg-slate-50 dark:bg-slate-900" id="services">
+          <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+              <h2
+                class="text-3xl md:text-4xl font-display font-bold text-slate-800 dark:text-white"
+                data-i18n="services.title"
+              >
+                Our Consulting Services
+              </h2>
+              <p
+                class="mt-4 max-w-2xl mx-auto text-lg text-slate-600 dark:text-slate-400"
+                data-i18n="services.subtitle"
+              >
+                Specialized expertise to meet your industry's highest standards.
+              </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div
+                class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary"
+              >
+                <div
+                  class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6"
+                >
+                  <img
+                    alt="Certified Welding Inspection (CWI) service icon"
+                    class="h-8 w-8 object-contain"
+                    loading="lazy"
+                    src="assets/icons/tool.webp"
+                  />
+                </div>
+                <h3
+                  class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3"
+                  data-i18n="services.cwi.title"
+                >
+                  Certified Welding Inspections (CWI):
+                </h3>
+                <p class="whitespace-pre-line" data-i18n="services.cwi.body">
+                  Certified Welding Inspection (CWI) service provides expert
+                  evaluation of welds for aircraft and industrial structures to
+                  ensure quality and safety.
+                </p>
+              </div>
+              <div
+                class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary"
+              >
+                <div
+                  class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6"
+                >
+                  <img
+                    alt="NDT Level III services icon"
+                    class="h-8 w-8 object-contain"
+                    loading="lazy"
+                    src="assets/icons/iconosvg/Asset 26.svg"
+                  />
+                </div>
+                <h3
+                  class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3"
+                  data-i18n="services.ndt.title"
+                >
+                  NDT:
+                </h3>
+                <ul
+                  class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300"
+                >
+                  <li data-i18n="services.ndt.item1">
+                    Develop and review Procedure and Technique Sheets.
+                  </li>
+                  <li data-i18n="services.ndt.item2">
+                    Provide training and certification for trainees and NDT
+                    Level I, II, and III personnel.
+                  </li>
+                  <li data-i18n="services.ndt.item3">
+                    Conduct proficiency evaluations and vision examinations for
+                    both NDT personnel and Quality Inspectors.
+                  </li>
+                  <li data-i18n="services.ndt.item4">
+                    Perform Probability of Detection (POD) studies.
+                  </li>
+                  <!-- <li data-i18n="services.ndt.item5">NDT department design and implementation support.</li> -->
+                </ul>
+              </div>
+              <div
+                class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary"
+              >
+                <div
+                  class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6"
+                >
+                  <img
+                    alt="QA/QC consulting icon"
+                    class="h-8 w-8 object-contain"
+                    loading="lazy"
+                    src="assets/icons/iconosvg/Asset 5.svg"
+                  />
+                </div>
+                <h3
+                  class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3"
+                  data-i18n="services.rt.title"
+                >
+                  QA/QC Consulting
+                </h3>
+                <p class="whitespace-pre-line" data-i18n="services.rt.body">
+                  Utilizing X-rays or gamma rays to view the internal structure
+                  of components.
+                </p>
+              </div>
+              <div
+                class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary"
+              >
+                <div
+                  class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6"
+                >
+                  <img
+                    alt="NADCAP audit support icon"
+                    class="h-8 w-8 object-contain"
+                    loading="lazy"
+                    src="assets/icons/nadcap.svg"
+                  />
+                </div>
+                <h3
+                  class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3"
+                  data-i18n="services.nc.title"
+                >
+                  Nadcap audit review:
+                </h3>
+                <ul
+                  class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300"
+                >
+                  <li data-i18n="services.nc.item1">
+                    Gap analysis to identify areas for improvement.
+                  </li>
+                  <li data-i18n="services.nc.item2">
+                    Documentation assistance for quality manuals and procedures.
+                  </li>
+                  <li data-i18n="services.nc.item3">
+                    Staff training on NADCAP standards and audit preparation.
+                  </li>
+                  <li data-i18n="services.nc.item4">
+                    Mock audits for compliance assessment and feedback.
+                  </li>
+                  <li data-i18n="services.nc.item5">
+                    Help with corrective action plans for audit findings.
+                  </li>
+                  <li data-i18n="services.nc.item6">
+                    Ongoing consultation to ensure sustained compliance.
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary"
+              >
+                <div
+                  class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6"
+                >
+                  <img
+                    alt="Ultrasonic Testing (UT) icon"
+                    class="h-8 w-8 object-contain"
+                    loading="lazy"
+                    src="assets/icons/iconosvg/Asset 1.svg"
+                  />
+                </div>
+                <h3
+                  class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3"
+                  data-i18n="services.ut.title"
+                >
+                  Ultrasonic Testing (UT)
+                </h3>
+                <p data-i18n="services.ut.body">
+                  A volumetric inspection method that transmits high-frequency
+                  sound waves deep into a material. It is used to detect
+                  internal, subsurface flaws that cannot be seen from the
+                  outside, as well as to precisely measure material thickness.
+                </p>
+              </div>
+              <div
+                class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary"
+              >
+                <div
+                  class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6"
+                >
+                  <img
+                    alt="Magnetic Particle Testing (MT) icon"
+                    class="h-8 w-8 object-contain"
+                    loading="lazy"
+                    src="assets/icons/iconosvg/Asset 12.svg"
+                  />
+                </div>
+                <h3
+                  class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3"
+                  data-i18n="services.mt.title"
+                >
+                  Magnetic Particle Testing (MT)
+                </h3>
+                <p data-i18n="services.mt.body">
+                  Designed specifically for ferromagnetic materials. It induces
+                  a magnetic field into the component and uses iron particles to
+                  instantly reveal surface and slightly subsurface
+                  discontinuities, such as fatigue cracks or manufacturing
+                  flaws.
+                </p>
+              </div>
+              <div
+                class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary"
+              >
+                <div
+                  class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6"
+                >
+                  <img
+                    alt="Liquid Penetrant Testing (PT) icon"
+                    class="h-8 w-8 object-contain"
+                    loading="lazy"
+                    src="assets/icons/iconosvg/Asset 8.svg"
+                  />
+                </div>
+                <h3
+                  class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3"
+                  data-i18n="services.pt.title"
+                >
+                  Liquid Penetrant Testing (PT)
+                </h3>
+                <p data-i18n="services.pt.body">
+                  A highly sensitive method used to detect surface-breaking
+                  defects in non-porous materials. A specialized dye (visible or
+                  fluorescent) is applied to the component, drawing itself into
+                  microscopic cracks and making them clearly visible under the
+                  right lighting.
+                </p>
+              </div>
+              <div
+                class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary"
+              >
+                <div
+                  class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6"
+                >
+                  <img
+                    alt="Visual Testing (VT) icon"
+                    class="h-8 w-8 object-contain"
+                    loading="lazy"
+                    src="assets/icons/iconosvg/Asset 10.svg"
+                  />
+                </div>
+                <h3
+                  class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3"
+                  data-i18n="services.vt.title"
+                >
+                  Visual Testing (VT)
+                </h3>
+                <p data-i18n="services.vt.body">
+                  The foundation of non-destructive testing. It involves the
+                  careful examination of a component's surface — either with the
+                  naked eye or using optical tools like borescopes and
+                  magnifiers — to detect visible flaws, physical damage, or
+                  corrosion.
+                </p>
+              </div>
+              <div
+                class="service-card bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-md border border-slate-200 dark:border-slate-700 transition-all transform hover:-translate-y-2 duration-300 hover:border-primary dark:hover:border-primary"
+              >
+                <div
+                  class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 mb-6"
+                >
+                  <img
+                    alt="Eddy Current Testing (ECT) icon"
+                    class="h-8 w-8 object-contain"
+                    loading="lazy"
+                    src="assets/icons/et.webp"
+                  />
+                </div>
+                <h3
+                  class="text-xl font-bold font-display text-slate-900 dark:text-white mb-3"
+                  data-i18n="services.pd.title"
+                >
+                  Eddy Current Testing (ECT)
+                </h3>
+                <p data-i18n="services.pd.body">
+                  Creating and validating NDT procedures to meet specific codes,
+                  standards, and client needs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="py-20" id="about">
+          <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+              <div class="md:w-1/2">
+                <img
+                  alt="Lion NDT technician performing nondestructive testing on an industrial component in Florida"
+                  class="rounded-lg shadow-2xl"
+                  src="assets/pc.webp"
+                />
+              </div>
+              <div class="md:w-1/2">
+                <h2
+                  class="text-3xl md:text-4xl font-display font-bold text-slate-800 dark:text-white mb-6"
+                  data-i18n="about.title"
+                >
+                  About Lion NDT
+                </h2>
+                <p class="text-lg mb-4" data-i18n="about.body1">
+                  Lion NDT is a leading provider of Nondestructive Testing (NDT)
+                  and inspection services. We are dedicated to delivering
+                  high-quality, reliable, and efficient solutions that ensure
+                  the safety and integrity of our clients' assets.
+                </p>
+                <p data-i18n="about.body2">
+                  Our mission is to be the trusted partner for industries that
+                  rely on the performance of their critical components. We
+                  combine state-of-the-art technology with the deep expertise of
+                  our certified professionals to offer unparalleled service and
+                  insights, helping you mitigate risk and optimize operations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="py-20 bg-slate-50 dark:bg-slate-900" id="contact">
+          <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+              <h2
+                class="text-3xl md:text-4xl font-display font-bold text-slate-800 dark:text-white"
+                data-i18n="contact.title"
+              >
+                Get in Touch
+              </h2>
+              <p class="text-2xl md:text-2xl text-slate-600">(657) 430-4666</p>
+              <p
+                class="mt-4 max-w-2xl mx-auto text-lg text-slate-600 dark:text-slate-400"
+                data-i18n="contact.subtitle"
+              >
+                Have a project in mind or need expert advice? Contact us today.
+              </p>
+              <p
+                class="mt-2 text-base font-medium text-primary"
+                data-i18n="contact.area"
+              >
+                Proudly serving aviation and industrial clients throughout
+                Florida, USA.
+              </p>
+            </div>
+            <div
+              class="max-w-2xl mx-auto bg-background-light dark:bg-background-dark p-8 rounded-lg shadow-lg border border-slate-200 dark:border-slate-700"
+            >
+              <form
+                action="#"
+                class="space-y-6"
+                id="contact-form"
+                method="POST"
+              >
+                <div>
+                  <label
+                    class="block text-sm font-medium text-slate-700 dark:text-slate-300"
+                    data-i18n="contact.name"
+                    for="name"
+                    >Full Name</label
+                  >
+                  <input
+                    autocomplete="name"
+                    class="mt-1 block w-full rounded-md border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm"
+                    id="name"
+                    name="name"
+                    type="text"
+                  />
+                </div>
+                <div>
+                  <label
+                    class="block text-sm font-medium text-slate-700 dark:text-slate-300"
+                    data-i18n="contact.email"
+                    for="email"
+                    >Email Address</label
+                  >
+                  <input
+                    autocomplete="email"
+                    class="mt-1 block w-full rounded-md border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm"
+                    id="email"
+                    name="email"
+                    type="email"
+                  />
+                </div>
+                <div>
+                  <label
+                    class="block text-sm font-medium text-slate-700 dark:text-slate-300"
+                    data-i18n="contact.message"
+                    for="message"
+                    >Message</label
+                  >
+                  <textarea
+                    class="mt-1 block w-full rounded-md border-slate-300 dark:border-slate-600 bg-background-light dark:bg-slate-800 shadow-sm focus:border-primary focus:ring-primary sm:text-sm"
+                    id="message"
+                    name="message"
+                    rows="4"
+                  ></textarea>
+                </div>
+                <div>
+                  <button
+                    class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition duration-300"
+                    data-i18n="contact.submit"
+                    type="submit"
+                  >
+                    Send Message
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="bg-slate-800 dark:bg-black text-slate-300">
+        <div class="container mx-auto px-6 py-8 text-center">
+          <a
+            class="group flex items-center justify-center space-x-4 mb-4"
+            href="#home"
+          >
+            <img
+              alt="Lion NDT logo"
+              class="h-12 w-auto px-10 invert brightness-3 saturate-90 hue-rotate-[165deg] transition duration-300 group-hover:brightness-150 group-hover:scale-105"
+              src="assets/logo.webp"
+            />
+          </a>
+          <div class="flex justify-center space-x-6 mb-4">
+            <a
+              class="hover:text-white"
+              data-i18n="nav.services"
+              href="#services"
+              >Services</a
+            >
+            <a class="hover:text-white" data-i18n="nav.aboutShort" href="#about"
+              >About</a
+            >
+            <a class="hover:text-white" data-i18n="nav.contact" href="#contact"
+              >Contact</a
+            >
+          </div>
+          <p class="text-sm text-slate-400" data-i18n="footer.copy">
+            © 2026 Lion NDT. All Rights Reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

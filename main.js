@@ -1,12 +1,14 @@
 const translations = {
   en: {
-    "meta.title": "Lion NDT - Nondestructive Consulting Services",
-    "meta.description": "Lion NDT provides nondestructive testing consulting, training, inspections, and Nadcap readiness services across Florida for aviation and industrial clients.",
+    "meta.title": "NDT Inspection & Consulting Services in Florida | Lion NDT",
+    "meta.description":
+      "Nondestructive testing (NDT) inspection, consulting, training & NADCAP support across Florida: CWI, UT, MT, PT, VT and ECT. Lion NDT — call (657) 430-4666.",
     "nav.home": "Home",
     "nav.services": "Services",
     "nav.about": "About Us",
     "nav.aboutShort": "About",
     "nav.contact": "Contact",
+    "hero.h1sub": "Nondestructive Testing & Inspection Services in Florida",
     "hero.tagline": "Pioneering Excellence in Nondestructive Consulting",
     "hero.description":
       "We provide advanced Nondestructive Testing (NDT) solutions, ensuring the integrity and reliability of your critical assets without compromising their structure. Our expert team delivers precision, safety, and peace of mind.",
@@ -16,21 +18,20 @@ const translations = {
       "Specialized expertise to meet your industry's highest standards.",
     "services.ut.title": "Ultrasonic Testing (UT)",
     "services.ut.body":
-      "High-frequency sound waves to detect internal flaws and characterize material thickness.",
+      "A volumetric inspection method that transmits high-frequency sound waves deep into a material. It is used to detect internal, subsurface flaws that cannot be seen from the outside, as well as to precisely measure material thickness.",
     "services.mt.title": "Magnetic Particle Testing (MT)",
     "services.mt.body":
-      "Detecting surface and near-surface discontinuities in ferromagnetic materials.",
+      "Designed specifically for ferromagnetic materials. It induces a magnetic field into the component and uses iron particles to instantly reveal surface and slightly subsurface discontinuities, such as fatigue cracks or manufacturing flaws.",
     "services.pt.title": "Liquid Penetrant Testing (PT)",
     "services.pt.body":
-      "Revealing surface-breaking defects in non-porous materials through dye bleed-out.",
+      "A highly sensitive method used to detect surface-breaking defects in non-porous materials. A specialized dye (visible or fluorescent) is applied to the component, drawing itself into microscopic cracks and making them clearly visible under the right lighting.",
     "services.rt.title": "QA/QC Consulting",
-    "services.rt.body":
-      `We assist aerospace and non-related organizations in complying with EASA, FAA, CAAC, and CAA regulations by developing and reviewing their Quality Management Systems, including AS9100, AS9110, RSQCM, RSM, and QCM manuals, procedures, and Safety Management Systems (SMS). 
+    "services.rt.body": `We assist aerospace and non-related organizations in complying with EASA, FAA, CAAC, and CAA regulations by developing and reviewing their Quality Management Systems, including AS9100, AS9110, RSQCM, RSM, and QCM manuals, procedures, and Safety Management Systems (SMS). 
       Our services include gap assessments, risk evaluations, corrective action plan development, and internal audits in line with regulatory standards. 
       We also provide comprehensive audit reports and tailored recommendations.`,
     "services.vt.title": "Visual Testing (VT)",
     "services.vt.body":
-      "Systematic observation of surfaces to identify discontinuities without equipment.",
+      "The foundation of non-destructive testing. It involves the careful examination of a component's surface either with the naked eye or using optical tools like borescopes and magnifiers to detect visible flaws, physical damage, or corrosion.",
 
     "services.pd.title": "Eddy Current Testing (ET)",
     "services.pd.body":
@@ -41,16 +42,21 @@ Services include defect detection, compliance checks, pre/post-weld evaluation, 
 
     "services.nc.title": "NADCAP Accreditation",
     "services.nc.item1": "Gap analysis to identify areas for improvement.",
-    "services.nc.item2": "Documentation assistance for quality manuals and procedures.",
-    "services.nc.item3": "Staff training on NADCAP standards and audit preparation.",
+    "services.nc.item2":
+      "Documentation assistance for quality manuals and procedures.",
+    "services.nc.item3":
+      "Staff training on NADCAP standards and audit preparation.",
     "services.nc.item4": "Mock audits for compliance assessment and feedback.",
-    "services.nc.item5": "Help with corrective action plans for audit findings.",
+    "services.nc.item5":
+      "Help with corrective action plans for audit findings.",
     "services.nc.item6": "Ongoing consultation to ensure sustained compliance.",
 
     "services.ndt.title": "NDT Level III Services",
     "services.ndt.item1": "Develop and review Procedure and Technique Sheets.",
-    "services.ndt.item2": "Provide training and certification for trainees and NDT Level I, II, and III personnel.",
-    "services.ndt.item3": "Conduct proficiency evaluations and vision examinations for both NDT personnel and Quality Inspectors.",
+    "services.ndt.item2":
+      "Provide training and certification for trainees and NDT Level I, II, and III personnel.",
+    "services.ndt.item3":
+      "Conduct proficiency evaluations and vision examinations for both NDT personnel and Quality Inspectors.",
     "services.ndt.item4": "Perform Probability of Detection (POD) studies.",
     /*"services.ndt.item5": "NDT department design and implementation support.",*/
 
@@ -62,23 +68,30 @@ Services include defect detection, compliance checks, pre/post-weld evaluation, 
     "contact.title": "Get in Touch",
     "contact.subtitle":
       "Have a project in mind or need expert advice? Contact us today.",
+    "contact.area":
+      "Proudly serving aviation and industrial clients throughout Florida, USA.",
     "contact.name": "Full Name",
     "contact.email": "Email Address",
     "contact.message": "Message",
     "contact.submit": "Send Message",
     "contact.successMessage": "Message sent. Thank you for reaching out!",
     "contact.errorMessage": "Could not send the message. Please try again.",
-    "footer.copy": "© 2025 Lion NDT. All Rights Reserved.",
+    "footer.copy": "© 2026 Lion NDT. All Rights Reserved.",
   },
   es: {
-    "meta.title": "Lion NDT - Servicios de consultoría END",
-    "meta.description": "Lion NDT ofrece consultoría, capacitación, inspecciones y preparación para Nadcap en Ensayos No Destructivos (END) en toda Florida para clientes de aviación e industria.",
+    "meta.title":
+      "Inspección y Consultoría de Ensayos No Destructivos en Florida | Lion NDT",
+    "meta.description":
+      "Ensayos No Destructivos (END): inspección, consultoría, formación y soporte NADCAP en toda Florida: CWI, UT, MT, PT, VT y ECT. Lion NDT — llama al (657) 430-4666.",
     "nav.home": "Inicio",
     "nav.services": "Servicios",
     "nav.about": "Sobre nosotros",
     "nav.aboutShort": "Sobre",
     "nav.contact": "Contacto",
-    "hero.tagline": "Excelencia pionera en consultoría de ensayos no destructivos",
+    "hero.h1sub":
+      "Servicios de Ensayos No Destructivos e Inspección en Florida",
+    "hero.tagline":
+      "Excelencia pionera en consultoría de ensayos no destructivos",
     "hero.description":
       "Ofrecemos soluciones avanzadas de Ensayos No Destructivos (END) para garantizar la integridad y la confiabilidad de sus activos críticos sin comprometer su estructura. Nuestro equipo experto entrega precisión, seguridad y tranquilidad.",
     "hero.cta": "Solicitar una consulta",
@@ -88,25 +101,24 @@ Services include defect detection, compliance checks, pre/post-weld evaluation, 
 
     "services.ut.title": "Ultrasonic Testing (UT)",
     "services.ut.body":
-      "Ondas de sonido de alta frecuencia para detectar fallas internas y medir espesores.",
+      "Un método de inspección volumétrica que transmite ondas de sonido de alta frecuencia hacia el interior del material. Se utiliza para detectar defectos internos no visibles desde el exterior y para medir con precisión el espesor del material.",
 
     "services.mt.title": "Magnetic Particle Testing (MT)",
     "services.mt.body":
-      "Detección de discontinuidades superficiales y cercanas a la superficie en materiales ferromagnéticos.",
+      "Diseñado específicamente para materiales ferromagnéticos. Induce un campo magnético en el componente y emplea partículas de hierro para revelar al instante discontinuidades superficiales y ligeramente subsuperficiales, como grietas por fatiga o defectos de fabricación.",
 
     "services.pt.title": "Liquid Penetrant Testing (PT)",
     "services.pt.body":
-      "Revela defectos abiertos a la superficie en materiales no porosos mediante tintes penetrantes.",
+      "Un método de alta sensibilidad para detectar defectos abiertos a la superficie en materiales no porosos. Se aplica un tinte especializado (visible o fluorescente) que penetra en las grietas microscópicas y las hace claramente visibles con la iluminación adecuada.",
 
     "services.rt.title": "QA/QC Consulting",
-    "services.rt.body":
-      `Ayudamos a las organizaciones aeroespaciales y afines a cumplir con las regulaciones de la EASA, la FAA, la CAAC y la CAA mediante el desarrollo y la revisión de sus Sistemas de Gestión de Calidad, incluyendo los manuales, procedimientos y Sistemas de Gestión de Seguridad (SMS) AS9100, AS9110, RSQCM, RSM y QCM.
+    "services.rt.body": `Ayudamos a las organizaciones aeroespaciales y afines a cumplir con las regulaciones de la EASA, la FAA, la CAAC y la CAA mediante el desarrollo y la revisión de sus Sistemas de Gestión de Calidad, incluyendo los manuales, procedimientos y Sistemas de Gestión de Seguridad (SMS) AS9100, AS9110, RSQCM, RSM y QCM.
        Nuestros servicios incluyen evaluaciones de deficiencias, evaluaciones de riesgos, desarrollo de planes de acción correctiva y auditorías internas conforme a las normas regulatorias.
        También proporcionamos informes de auditoría completos y recomendaciones personalizadas`,
 
     "services.vt.title": "Visual Testing (VT)",
     "services.vt.body":
-      "Inspección visual sistemática para identificar discontinuidades sin equipo adicional.",
+      "La base de los ensayos no destructivos. Consiste en el examen minucioso de la superficie de un componente a simple vista o con herramientas ópticas como boroscopios y lupas para detectar defectos visibles, daños físicos o corrosión.",
     "services.pd.title": "Eddy Current Testing (ET)",
     "services.pd.body":
       "Es un método de prueba no destructivo que utiliza inducción electromagnética para encontrar defectos como grietas y corrosión en materiales conductores, principalmente metales.",
@@ -116,18 +128,27 @@ Services include defect detection, compliance checks, pre/post-weld evaluation, 
      Los servicios incluyen detección de defectos, verificación de cumplimiento, evaluación antes y después de la soldadura, informes detallados y recomendaciones correctivas.`,
 
     "services.nc.title": "Acreditación NADCAP",
-    "services.nc.item1": "Análisis de brechas para identificar áreas de mejora.",
-    "services.nc.item2": "Apoyo documental para manuales de calidad y procedimientos.",
-    "services.nc.item3": "Capacitación del personal en estándares NADCAP y preparación de auditorías.",
-    "services.nc.item4": "Auditorías simuladas para evaluar cumplimiento y brindar retroalimentación.",
-    "services.nc.item5": "Ayuda con planes de acción correctiva ante hallazgos de auditoría.",
+    "services.nc.item1":
+      "Análisis de brechas para identificar áreas de mejora.",
+    "services.nc.item2":
+      "Apoyo documental para manuales de calidad y procedimientos.",
+    "services.nc.item3":
+      "Capacitación del personal en estándares NADCAP y preparación de auditorías.",
+    "services.nc.item4":
+      "Auditorías simuladas para evaluar cumplimiento y brindar retroalimentación.",
+    "services.nc.item5":
+      "Ayuda con planes de acción correctiva ante hallazgos de auditoría.",
     "services.nc.item6": "Consultoría continua para mantener el cumplimiento.",
 
     "services.ndt.title": "Servicios de Nivel III END",
-    "services.ndt.item1": "Desarrollar y revisar Hojas de Procedimiento y Técnica.",
-    "services.ndt.item2": "Brindar capacitación y certificación para aprendices y personal END Nivel I, II y III. personal de acuerdo con SNT-TC-1A, NAS 410 y otros estándares de la industria.",
-    "services.ndt.item3": "Realizar evaluaciones de competencia y exámenes de visión tanto para el personal de END como para los inspectores de calidad.",
-    "services.ndt.item4": "Realizar estudios de Probabilidad de Detección (POD).",
+    "services.ndt.item1":
+      "Desarrollar y revisar Hojas de Procedimiento y Técnica.",
+    "services.ndt.item2":
+      "Brindar capacitación y certificación para aprendices y personal END Nivel I, II y III. personal de acuerdo con SNT-TC-1A, NAS 410 y otros estándares de la industria.",
+    "services.ndt.item3":
+      "Realizar evaluaciones de competencia y exámenes de visión tanto para el personal de END como para los inspectores de calidad.",
+    "services.ndt.item4":
+      "Realizar estudios de Probabilidad de Detección (POD).",
     "about.title": "Acerca de Lion NDT",
     "about.body1":
       "Lion NDT es un proveedor líder de servicios de Ensayos No Destructivos (END) e inspección. Nos dedicamos a entregar soluciones de alta calidad, confiables y eficientes que aseguren la seguridad e integridad de los activos de nuestros clientes.",
@@ -136,13 +157,15 @@ Services include defect detection, compliance checks, pre/post-weld evaluation, 
     "contact.title": "Ponte en contacto",
     "contact.subtitle":
       "¿Tienes un proyecto en mente o necesitas asesoría? Escríbenos hoy mismo.",
+    "contact.area":
+      "Con orgullo al servicio de clientes de aviación e industria en toda Florida, EE. UU.",
     "contact.name": "Nombre completo",
     "contact.email": "Correo electrónico",
     "contact.message": "Mensaje",
     "contact.submit": "Enviar mensaje",
     "contact.successMessage": "Mensaje enviado. ¡Gracias por contactarnos!",
     "contact.errorMessage": "No se pudo enviar el mensaje. Inténtalo de nuevo.",
-    "footer.copy": "© 2025 Lion NDT. Todos los derechos reservados.",
+    "footer.copy": "© 2026 Lion NDT. Todos los derechos reservados.",
   },
 };
 
@@ -175,7 +198,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!emailJsReady) {
       emailJsReady = new Promise((resolve, reject) => {
         const script = document.createElement("script");
-        script.src = "https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js";
+        script.src =
+          "https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js";
         script.onload = () => {
           if (window.emailjs) {
             window.emailjs.init(PUBLIC_KEY);
@@ -213,7 +237,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (ogTitle && dictionary["meta.title"]) {
       ogTitle.setAttribute("content", dictionary["meta.title"]);
     }
-    const ogDescription = document.querySelector('meta[property="og:description"]');
+    const ogDescription = document.querySelector(
+      'meta[property="og:description"]',
+    );
     if (ogDescription && dictionary["meta.description"]) {
       ogDescription.setAttribute("content", dictionary["meta.description"]);
     }
@@ -221,9 +247,14 @@ document.addEventListener("DOMContentLoaded", () => {
     if (twitterTitle && dictionary["meta.title"]) {
       twitterTitle.setAttribute("content", dictionary["meta.title"]);
     }
-    const twitterDescription = document.querySelector('meta[name="twitter:description"]');
+    const twitterDescription = document.querySelector(
+      'meta[name="twitter:description"]',
+    );
     if (twitterDescription && dictionary["meta.description"]) {
-      twitterDescription.setAttribute("content", dictionary["meta.description"]);
+      twitterDescription.setAttribute(
+        "content",
+        dictionary["meta.description"],
+      );
     }
 
     document.documentElement.setAttribute("lang", lang);
@@ -241,7 +272,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const startHeroRotation = () => {
     if (!heroSection || heroBackgrounds.length < 2) return;
-    const heroImages = ["assets/2.jpeg", "assets/drone.jpeg", "assets/3.jpeg", "assets/4.jpeg", "assets/5.jpeg", "assets/6.jpeg", "assets/7.jpeg", "assets/8.jpeg", "assets/9.jpeg"];
+    const heroImages = [
+      "assets/2.webp",
+      "assets/drone.webp",
+      "assets/3.webp",
+      "assets/4.webp",
+      "assets/5.webp",
+      "assets/6.webp",
+      "assets/7.webp",
+      "assets/8.webp",
+      "assets/9.webp",
+    ];
     let current = 0;
 
     // Preload to reduce flicker
@@ -273,6 +314,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
   startHeroRotation();
 
+  // Header transparente sobre el hero; se vuelve sólido al hacer scroll
+  const siteHeader = document.getElementById("site-header");
+  const updateHeaderState = () => {
+    if (!siteHeader) return;
+    siteHeader.classList.toggle("scrolled", window.scrollY > 40);
+  };
+  window.addEventListener("scroll", updateHeaderState, { passive: true });
+  updateHeaderState();
+
   const toggleMobileMenu = (forceOpen) => {
     if (!mobileMenu || !mobileMenuButton || !mobileMenuIcon) return;
     const isOpen =
@@ -282,6 +332,14 @@ document.addEventListener("DOMContentLoaded", () => {
     mobileMenu.classList.toggle("hidden", !isOpen);
     mobileMenuButton.setAttribute("aria-expanded", String(isOpen));
     mobileMenuIcon.textContent = isOpen ? "close" : "menu";
+
+    // Con el menú abierto, el header se vuelve sólido para que el
+    // desplegable tenga un fondo limpio; al cerrar, recalcula según el scroll.
+    if (siteHeader) {
+      siteHeader.classList.toggle("menu-open", isOpen);
+      if (isOpen) siteHeader.classList.add("scrolled");
+      else updateHeaderState();
+    }
   };
 
   if (mobileMenuButton) {
@@ -314,13 +372,13 @@ document.addEventListener("DOMContentLoaded", () => {
           Promise.all([
             email.sendForm(SERVICE_ID, TEMPLATE_INTERNAL_ID, contactForm),
             email.sendForm(SERVICE_ID, TEMPLATE_USER_ID, contactForm),
-          ])
+          ]),
         )
         .then(() => {
           const dict = translations[currentLang] || translations.en;
           alert(
             dict["contact.successMessage"] ||
-              "Message sent. We have also sent you a confirmation email."
+              "Message sent. We have also sent you a confirmation email.",
           );
           contactForm.reset();
         })
@@ -329,7 +387,7 @@ document.addEventListener("DOMContentLoaded", () => {
           const dict = translations[currentLang] || translations.en;
           alert(
             dict["contact.errorMessage"] ||
-              "Could not send your message. Please try again."
+              "Could not send your message. Please try again.",
           );
         });
     });
