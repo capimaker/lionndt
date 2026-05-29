@@ -12,6 +12,14 @@
   "author": "",
   "license": "ISC",
   "type": "commonjs",
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions",
+    "Safari >= 12",
+    "iOS >= 12",
+    "Firefox ESR",
+    "not dead"
+  ],
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.10",
     "autoprefixer": "^10.4.22",

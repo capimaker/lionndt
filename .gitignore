@@ -2,7 +2,7 @@
 node_modules/
 
 # build output
-
+.claude
 
 # logs
 npm-debug.log*
