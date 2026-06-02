@@ -26,9 +26,7 @@ const translations = {
     "services.pt.body":
       "A highly sensitive method used to detect surface-breaking defects in non-porous materials. A specialized dye (visible or fluorescent) is applied to the component, drawing itself into microscopic cracks and making them clearly visible under the right lighting.",
     "services.rt.title": "QA/QC Consulting",
-    "services.rt.body": `We assist aerospace and non-related organizations in complying with EASA, FAA, CAAC, and CAA regulations by developing and reviewing their Quality Management Systems, including AS9100, AS9110, RSQCM, RSM, and QCM manuals, procedures, and Safety Management Systems (SMS). 
-      Our services include gap assessments, risk evaluations, corrective action plan development, and internal audits in line with regulatory standards. 
-      We also provide comprehensive audit reports and tailored recommendations.`,
+    "services.rt.body": `We help aerospace and other organizations achieve compliance with EASA, FAA, CAAC, and CAA regulations by identifying operational gaps and building robust management frameworks. We specialize in developing, reviewing, and optimizing Quality Management Systems (QMS) and Safety Management Systems (SMS), including AS9100, AS9110, RSQCM, RSM, and QCM manuals. From targeted gap assessments and risk evaluations to internal audits and corrective action planning, we provide the comprehensive reports and tailored recommendations you need to ensure total regulatory readiness.`,
     "services.vt.title": "Visual Testing (VT)",
     "services.vt.body":
       "The foundation of non-destructive testing. It involves the careful examination of a component's surface either with the naked eye or using optical tools like borescopes and magnifiers to detect visible flaws, physical damage, or corrosion.",
@@ -89,7 +87,7 @@ Services include defect detection, compliance checks, pre/post-weld evaluation, 
     "nav.aboutShort": "Sobre",
     "nav.contact": "Contacto",
     "hero.h1sub":
-      "Servicios de Ensayos No Destructivos e Inspección en Florida",
+      "Consultoría en ensayos no destructivos y control de calidad, con sede en Miami, Florida.",
     "hero.tagline":
       "Excelencia pionera en consultoría de ensayos no destructivos",
     "hero.description":
