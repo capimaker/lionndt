@@ -8,7 +8,8 @@ const translations = {
     "nav.about": "About Us",
     "nav.aboutShort": "About",
     "nav.contact": "Contact",
-    "hero.h1sub": "Nondestructive Testing & Inspection Services in Florida",
+    "hero.h1sub":
+      "Nondestructive Testing & Quality Assurance Consulting, Based in Miami, FL",
     "hero.tagline": "Pioneering Excellence in Nondestructive Consulting",
     "hero.description":
       "We provide advanced Nondestructive Testing (NDT) solutions, ensuring the integrity and reliability of your critical assets without compromising their structure. Our expert team delivers precision, safety, and peace of mind.",
